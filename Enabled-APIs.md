@@ -1,0 +1,22 @@
+- Contacts API 	
+- Gmail API	
+- Google Apps Marketplace API 
+- Google Apps Marketplace SDK
+- Google Calendar API	
+- Google Cloud Datastore API	
+- Google Cloud Datastore API (v1beta2)	
+- Google Cloud Deployment Manager API	
+- Google Cloud Deployment Manager V2	
+- Google Cloud Logging API
+- Google Cloud SQL
+- Google Cloud Storage
+- Google Cloud Storage JSON API	
+- Google Compute Engine API	
+- Google Drive API	
+- Google Maps JavaScript API	
+- Google Picker API	
+- Google+ API
+- Google+ Hangouts API	
+- PageSpeed Insights API	
+- Tasks API	
+- YouTube Data API v3
